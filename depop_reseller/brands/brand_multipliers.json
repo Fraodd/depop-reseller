@@ -1,0 +1,14 @@
+{
+  "Nike": { "multiplier": 1.08, "tier": "high" },
+  "Adidas": { "multiplier": 1.05, "tier": "high" },
+  "Carhartt": { "multiplier": 1.12, "tier": "high" },
+  "Patagonia": { "multiplier": 1.15, "tier": "high" },
+  "Arc'teryx": { "multiplier": 1.18, "tier": "high" },
+  "Supreme": { "multiplier": 1.2, "tier": "hype" },
+  "Stüssy": { "multiplier": 1.1, "tier": "hype" },
+  "Stussy": { "multiplier": 1.1, "tier": "hype" },
+  "Ralph Lauren": { "multiplier": 1.06, "tier": "mid" },
+  "Levi's": { "multiplier": 1.03, "tier": "mid" },
+  "Levis": { "multiplier": 1.03, "tier": "mid" },
+  "_default": { "multiplier": 1.0, "tier": "unknown" }
+}

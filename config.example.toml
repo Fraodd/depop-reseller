@@ -1,0 +1,33 @@
+# Copy to config.toml in the project root to override defaults.
+
+database_filename = "depop_reseller.db"
+log_level = "INFO"
+
+[rate_limit]
+min_delay_sec = 2.0
+max_delay_sec = 5.0
+min_interval_between_searches_sec = 3.0
+token_bucket_capacity = 10
+token_refill_per_sec = 0.3
+
+[scraper]
+headless = true
+max_pages_per_keyword = 5
+max_concurrent_keywords = 1
+human_like_scroll = false
+
+[deal]
+alert_min_score = 75.0
+highlight_min_score = 60.0
+discord_debounce_hours = 6.0
+
+[fees]
+platform_fee_rate = 0.10
+payment_processing_rate = 0.034
+payment_processing_fixed_cents = 30
+estimated_shipping_out_cents = 600
+estimated_shipping_in_cents = 600
+
+[paths]
+data_dir = "data"
+log_dir = "logs"

@@ -132,7 +132,7 @@ GitHub Actions (`.github/workflows/ci.yml`) runs `pytest` on Python 3.11 and 3.1
 
 ```powershell
 pip install pyinstaller
-pyinstaller build\depop_reseller.spec
+pyinstaller depop_reseller.spec
 ```
 
 Outputs appear under `dist/depop_reseller/`. Run `dist\depop_reseller\depop_reseller.exe`.

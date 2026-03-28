@@ -26,3 +26,6 @@ htmlcov/
 *.log
 .DS_Store
 Thumbs.db
+
+# Local PyInstaller / release artifacts (upload via gh release, do not commit)
+depop-reseller-*-windows*.zip
